@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      display: flex;
+      min-height: 100vh;
+    }
+
+    .sidebar {
+      background: #f1f1f1;
+      padding: 20px;
+      width: 200px;
+      text-align: center;
+    }
+
+    .sidebar img {
+      width: 80px;
+      border-radius: 50%;
+      margin-bottom: 10px;
+    }
+
+    .sidebar nav a {
+      display: block;
+      margin: 10px 0;
+      text-decoration: none;
+      color: #333;
+    }
+
+    .main {
+      flex: 1;
+      padding: 20px;
+    }
+
+    h1 {
+      margin-bottom: 20px;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: space-between;
+    }
+
+    .card {
+      width: calc(33.333% - 13.33px);
+      background: #eee;
+      border-radius: 8px;
+      padding: 10px;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 4px;
+    }
+
+    @media (max-width: 768px) {
+      .card {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <img src="https://www.w3schools.com/w3images/avatar_g2.jpg" alt="avatar" />
+      <h2>PORTFOLIO</h2>
+      <nav>
+        <a href="#">PORTFOLIO</a>
+        <a href="#">ABOUT</a>
+        <a href="#">CONTACT</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <h1>My Portfolio</h1>
+      <div class="gallery">
+        <div class="card">
+          <img src="https://picsum.photos/id/1015/600/400" alt="image1">
+          <p>Project 1</p>
+        </div>
+        <div class="card">
+          <img src="https://picsum.photos/id/1016/600/400" alt="image2">
+          <p>Project 2</p>
+        </div>
+        <div class="card">
+          <img src="https://picsum.photos/id/1018/600/400" alt="image3">
+          <p>Project 3</p>
+        </div>
+        <div class="card">
+          <img src="https://picsum.photos/id/1020/600/400" alt="image4">
+          <p>Project 4</p>
+        </div>
+        <div class="card">
+          <img src="https://picsum.photos/id/1024/600/400" alt="image5">
+          <p>Project 5</p>
+        </div>
+        <div class="card">
+          <img src="https://picsum.photos/id/1035/600/400" alt="image6">
+          <p>Project 6</p>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
